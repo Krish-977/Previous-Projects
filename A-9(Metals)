@@ -1,5 +1,4 @@
-// This Pine Script™ code is subject to the terms of the Mozilla Public License 2.0 at https://mozilla.org/MPL/2.0/
-// © Smollet / WIN THE TRADE (combined) + EOD Trailing Drawdown integration
+//the following is a pinscript script, made for tradingview
 //@version=6
 strategy('A-9', overlay = true, process_orders_on_close = true, calc_on_every_tick = true, max_labels_count = 500, max_lines_count = 500, max_polylines_count = 100, margin_long = 0, margin_short = 0,
      commission_type = strategy.commission.cash_per_contract,
